@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidade e Termos de Uso (LGPD) — BinderBR TCG</title>
+  <meta name="description" content="Política de Privacidade, conformidade com a LGPD (Lei nº 13.709/2018) e Termos de Uso do aplicativo Android BinderBR TCG (com.santiniss.binderbrtcg) — Inventário &amp; Scanner TCG em R$.">
+  <meta name="robots" content="index, follow">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-alt: #f1f5f9;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --border: #cbd5e1;
+      --accent: #1d4ed8;
+      --accent-hover: #1e40af;
+      --accent-soft: #eff6ff;
+      --warn-bg: #fffbeb;
+      --warn-border: #d97706;
+      --warn-text: #78350f;
+      --mark-bg: #fef08a;
+      --mark-text: #713f12;
+      --badge-bg: #e2e8f0;
+      --badge-text: #0f172a;
+      --radius: 12px;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --surface: #111827;
+        --surface-alt: #1e293b;
+        --text: #f1f5f9;
+        --text-muted: #cbd5e1;
+        --border: #334155;
+        --accent: #60a5fa;
+        --accent-hover: #93c5fd;
+        --accent-soft: #172554;
+        --warn-bg: #291d09;
+        --warn-border: #f59e0b;
+        --warn-text: #fde68a;
+        --mark-bg: #713f12;
+        --mark-text: #fef08a;
+        --badge-bg: #1e293b;
+        --badge-text: #e2e8f0;
+        --shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      background-color: var(--bg);
+      color: var(--text);
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      z-index: 100;
+      background: #1d4ed8;
+      color: #ffffff;
+      padding: 0.75rem 1.25rem;
+      font-weight: 700;
+      text-decoration: none;
+      border-radius: 0 0 8px 0;
+    }
+
+    .skip-link:focus {
+      left: 0.5rem;
+      top: 0.5rem;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 1.5rem 1rem 3rem;
+    }
+
+    header.site-header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.75rem 1.5rem;
+      box-shadow: var(--shadow);
+      margin-bottom: 1.5rem;
+    }
+
+    .brand-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.6rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 0.2rem 0.65rem;
+      border-radius: 999px;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      font-size: 0.8rem;
+      font-weight: 600;
+      border: 1px solid var(--border);
+    }
+
+    h1 {
+      margin: 0.25rem 0 0.35rem;
+      font-size: clamp(1.45rem, 3vw, 2rem);
+      line-height: 1.25;
+      color: var(--text);
+    }
+
+    .subtitle {
+      margin: 0 0 1rem;
+      font-size: 1.05rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.75rem;
+      margin: 1rem 0;
+      padding: 1rem;
+      background: var(--surface-alt);
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      font-size: 0.92rem;
+    }
+
+    .meta-grid div strong {
+      display: block;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-muted);
+    }
+
+    .callout {
+      padding: 1rem 1.15rem;
+      border-radius: 8px;
+      border-left: 4px solid var(--warn-border);
+      background: var(--warn-bg);
+      color: var(--warn-text);
+      margin-top: 1rem;
+      font-size: 0.95rem;
+    }
+
+    .callout strong {
+      display: block;
+      margin-bottom: 0.2rem;
+    }
+
+    mark.editable {
+      background: var(--mark-bg);
+      color: var(--mark-text);
+      padding: 0.1rem 0.4rem;
+      border-radius: 4px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.9em;
+      font-weight: 700;
+      word-break: break-all;
+    }
+
+    nav.toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 1.5rem;
+      box-shadow: var(--shadow);
+    }
+
+    nav.toc h2 {
+      margin: 0 0 0.75rem;
+      font-size: 1.05rem;
+      border: none;
+      padding: 0;
+    }
+
+    nav.toc ol {
+      margin: 0;
+      padding-left: 1.25rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 0.35rem 1.25rem;
+    }
+
+    nav.toc a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    nav.toc a:hover,
+    nav.toc a:focus {
+      text-decoration: underline;
+      color: var(--accent-hover);
+    }
+
+    main section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      margin-bottom: 1.25rem;
+      box-shadow: var(--shadow);
+    }
+
+    h2 {
+      margin-top: 0;
+      margin-bottom: 0.85rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--border);
+      font-size: 1.28rem;
+      line-height: 1.35;
+    }
+
+    h3 {
+      margin-top: 1.15rem;
+      margin-bottom: 0.5rem;
+      font-size: 1.05rem;
+    }
+
+    p {
+      margin: 0 0 0.85rem;
+    }
+
+    ul, ol {
+      margin: 0 0 0.85rem;
+      padding-left: 1.35rem;
+    }
+
+    li {
+      margin-bottom: 0.35rem;
+    }
+
+    a {
+      color: var(--accent);
+    }
+
+    a:hover,
+    a:focus {
+      color: var(--accent-hover);
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+      background: var(--surface-alt);
+      padding: 0.1rem 0.35rem;
+      border-radius: 4px;
+      border: 1px solid var(--border);
+    }
+
+    .summary-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.85rem;
+      margin: 0.75rem 0 0.25rem;
+    }
+
+    .summary-card {
+      background: var(--accent-soft);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.9rem 1rem;
+    }
+
+    .summary-card h3 {
+      margin: 0 0 0.35rem;
+      font-size: 0.98rem;
+    }
+
+    .summary-card p {
+      margin: 0;
+      font-size: 0.92rem;
+    }
+
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      margin: 0.75rem 0;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+
+    table {
+      width: 100%;
+      min-width: 540px;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+    }
+
+    th,
+    td {
+      text-align: left;
+      vertical-align: top;
+      padding: 0.75rem 0.85rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    th {
+      background: var(--surface-alt);
+      font-weight: 700;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    footer.site-footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      padding: 1.5rem 0.5rem 0;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 1rem 0.75rem 2rem;
+      }
+
+      header.site-header,
+      nav.toc,
+      main section {
+        padding: 1.15rem 1rem;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        color: #000000;
+      }
+
+      .skip-link,
+      nav.toc {
+        display: none;
+      }
+
+      header.site-header,
+      main section {
+        box-shadow: none;
+        border: 1px solid #cbd5e1;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a href="#conteudo" class="skip-link">Pular para o conteúdo</a>
+
+  <div class="container">
+    <header class="site-header">
+      <div class="brand-row">
+        <span class="badge">LGPD — Lei nº 13.709/2018</span>
+        <span class="badge">Android · com.santiniss.binderbrtcg</span>
+        <span class="badge">Público 13+ / Colecionadores</span>
+      </div>
+
+      <h1>Política de Privacidade e Termos de Uso — BinderBR TCG</h1>
+      <p class="subtitle">Inventário &amp; Scanner TCG em R$</p>
+
+      <div class="meta-grid">
+        <div>
+          <strong>Aplicativo &amp; Pacote</strong>
+          <span>BinderBR TCG (<code>com.santiniss.binderbrtcg</code>)</span>
+        </div>
+        <div>
+          <strong>Controlador / Desenvolvedor</strong>
+          <span>santiniss — <a href="https://github.com/santiniss" rel="noopener noreferrer">https://github.com/santiniss</a></span>
+        </div>
+        <div>
+          <strong>Canal de Contato / Encarregado (DPO)</strong>
+          <span><mark class="editable">[PREENCHER_EMAIL_CONTATO_SANTINISS]</mark></span>
+        </div>
+        <div>
+          <strong>Vigência / Última atualização</strong>
+          <span>29 de novembro de 2026</span>
+        </div>
+      </div>
+
+      <div class="callout" role="note" aria-label="Aviso legal independente">
+        <strong>Aviso Legal Independente</strong>
+        App não oficial, sem afiliação com Nintendo / Creatures / GAME FREAK / The Pokémon Company.
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="Índice da política">
+      <h2>Índice</h2>
+      <ol>
+        <li><a href="#identificacao">1. Identificação e Escopo</a></li>
+        <li><a href="#resumo">2. Resumo Rápido de Privacidade</a></li>
+        <li><a href="#dados-locais">3. Dados Armazenados Localmente (AsyncStorage)</a></li>
+        <li><a href="#permissoes-ocr">4. Permissões Android, Câmera, Galeria e OCR</a></li>
+        <li><a href="#comunicacoes">5. Comunicações Externas e Links no Navegador</a></li>
+        <li><a href="#publicidade">6. Publicidade (Google AdMob) e Consentimento UMP</a></li>
+        <li><a href="#publico-alvo">7. Público-Alvo (13+ / Colecionadores)</a></li>
+        <li><a href="#lgpd-direitos">8. Bases Legais e Direitos do Titular (LGPD)</a></li>
+        <li><a href="#retencao">9. Retenção e Exclusão de Dados</a></li>
+        <li><a href="#termos">10. Termos de Uso e Isenção de Responsabilidade</a></li>
+      </ol>
+    </nav>
+
+    <main id="conteudo">
+      <section id="identificacao">
+        <h2>1. Identificação e Escopo</h2>
+        <p>
+          Esta Política de Privacidade e estes Termos de Uso regulam o tratamento de dados e as condições de utilização do aplicativo móvel Android
+          <strong>BinderBR TCG</strong> (identificador de pacote <code>com.santiniss.binderbrtcg</code>), com subtítulo
+          <em>"Inventário &amp; Scanner TCG em R$"</em>, desenvolvido e mantido de forma independente por <strong>santiniss</strong>.
+        </p>
+        <p>
+          Para dúvidas, solicitações sobre privacidade ou exercício de direitos previstos na Lei Geral de Proteção de Dados Pessoais
+          (<strong>LGPD — Lei nº 13.709/2018</strong>), entre em contato pelo canal do controlador/encarregado:
+          <mark class="editable">[PREENCHER_EMAIL_CONTATO_SANTINISS]</mark> ou pelo perfil oficial
+          <a href="https://github.com/santiniss" rel="noopener noreferrer">https://github.com/santiniss</a>.
+        </p>
+        <p>
+          <strong>Declaração de independência:</strong> <em>App não oficial, sem afiliação com Nintendo / Creatures / GAME FREAK / The Pokémon Company.</em>
+        </p>
+      </section>
+
+      <section id="resumo">
+        <h2>2. Resumo Rápido de Privacidade (Transparência)</h2>
+        <div class="summary-cards">
+          <div class="summary-card">
+            <h3>100% Local na v1</h3>
+            <p>O inventário, a lista de desejos (Wantlist) e as preferências ficam salvos apenas no seu aparelho via <code>AsyncStorage</code>, sem conta, login ou servidor próprio.</p>
+          </div>
+          <div class="summary-card">
+            <h3>Scanner 100% no Aparelho</h3>
+            <p>A leitura de cartas usa Google ML Kit OCR localmente (<code>expo-text-extractor</code>). Nenhuma foto de carta é enviada para servidores de IA ou nuvem.</p>
+          </div>
+          <div class="summary-card">
+            <h3>Anúncios com Consentimento UMP</h3>
+            <p>O app exibe apenas um banner adaptativo discreto no rodapé (Google AdMob) com gestão de consentimento (UMP) para público <strong>13+ / Colecionadores</strong>.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="dados-locais">
+        <h2>3. Dados Armazenados Localmente no Dispositivo (<code>AsyncStorage</code>)</h2>
+        <p>
+          Na versão v1, o <strong>BinderBR TCG</strong> utiliza armazenamento estritamente local no dispositivo (<code>@react-native-async-storage/async-storage</code>).
+          O desenvolvedor não recebe, não coleta e não possui acesso remoto a esses registros.
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Categoria Local</th>
+                <th>Conteúdo Armazenado</th>
+                <th>Finalidade e Controle</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Inventário de Cartas</strong></td>
+                <td>Identificador da carta, nome, coleção, número, raridade, variante (Normal, Reverse Holo, Holofoil, 1ª Edição), estado (NM/SP/MP/HP/D), idioma, quantidade e preço personalizado opcional.</td>
+                <td>Organizar e calcular o valor estimado da coleção pessoal em R$ no aparelho.</td>
+              </tr>
+              <tr>
+                <td><strong>Lista de Desejos Global (Wantlist)</strong></td>
+                <td>Cartas desejadas de múltiplas coleções, variante alvo, quantidade desejada, prioridade, teto de preço em R$ e anotações.</td>
+                <td>Acompanhar cartas faltantes e gerar links/listas de busca para a LigaPokémon quando solicitado pelo usuário.</td>
+              </tr>
+              <tr>
+                <td><strong>Preferências do App</strong></td>
+                <td>Fonte de cotação preferida (TCGplayer ou Cardmarket), câmbio automático ou manual, tema visual (Claro, Escuro ou Sistema) e preferência de consentimento de anúncios.</td>
+                <td>Manter a experiência personalizada localmente no dispositivo.</td>
+              </tr>
+              <tr>
+                <td><strong>Cache Temporário de Catálogo e Câmbio</strong></td>
+                <td>Lista/detalhes de coleções (TTL de ~12 horas) e cotações USD/EUR → R$ (TTL de ~3 horas).</td>
+                <td>Reduzir consumo de dados móveis e acelerar buscas offline/locais.</td>
+              </tr>
+              <tr>
+                <td><strong>Backup Manual (JSON)</strong></td>
+                <td>Arquivo JSON estruturado gerado sob demanda via função <em>Exportar / Importar Backup</em>.</td>
+                <td>Portabilidade e cópia de segurança sob custódia exclusiva do usuário; nenhum envio automático à nuvem.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="permissoes-ocr">
+        <h2>4. Permissões do Android, Câmera, Galeria e Ciclo de Vida de Imagens do Scanner</h2>
+        <ul>
+          <li>
+            <strong>Permissão solicitada:</strong> o aplicativo solicita apenas a permissão sensível <code>android.permission.CAMERA</code>, usada exclusivamente quando você aciona o scanner para ler o nome e a numeração da carta.
+          </li>
+          <li>
+            <strong>Permissões bloqueadas/suprimidas:</strong> permissões desnecessárias de microfone (<code>RECORD_AUDIO</code>) e de acesso amplo ao armazenamento legado (<code>READ_EXTERNAL_STORAGE</code> e <code>WRITE_EXTERNAL_STORAGE</code>) são explicitamente bloqueadas na configuração Android do aplicativo.
+          </li>
+          <li>
+            <strong>Galeria (<code>PickVisualMedia</code>):</strong> ao escolher uma imagem existente, o app utiliza o seletor nativo de mídia do Android, acessando pontualmente apenas a imagem selecionada por você.
+          </li>
+          <li>
+            <strong>Processamento OCR local e exclusão imediata:</strong> a imagem capturada ou recortada temporariamente para leitura é analisada no próprio dispositivo pelo <strong>Google ML Kit</strong> (via <code>expo-text-extractor</code>). Todas as cópias temporárias geradas no cache do scanner (captura da câmera e recorte/redimensionamento) são <strong>excluídas automaticamente do cache logo após a leitura</strong> (bloco <code>finally</code>), sem envio a servidores externos e sem apagar o arquivo original da sua galeria.
+          </li>
+        </ul>
+      </section>
+
+      <section id="comunicacoes">
+        <h2>5. Comunicações Externas de Rede (APIs Públicas e Links no Navegador)</h2>
+        <p>
+          Todas as requisições de rede realizadas pelo aplicativo utilizam exclusivamente protocolo seguro <strong>HTTPS (TLS)</strong>. Não há transmissão de dados pessoais, identificadores de conta ou conteúdo do seu inventário para APIs de catálogo.
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Serviço / Domínio Externo</th>
+                <th>Dados Enviados</th>
+                <th>Finalidade</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>TCGdex API</strong><br><code>https://api.tcgdex.net/v2/pt</code> e <code>/en</code></td>
+                <td>Apenas texto de busca (nome, número ou código da coleção). Nenhum dado pessoal.</td>
+                <td>Identificação de cartas e obtenção de metadados públicos e valores de referência (TCGplayer / Cardmarket).</td>
+              </tr>
+              <tr>
+                <td><strong>CDNs de Imagens TCG</strong><br><code>https://images.pokemontcg.io</code> e <code>https://assets.tcgdex.net</code></td>
+                <td>Identificador público da coleção/carta na URL da imagem.</td>
+                <td>Exibição da arte pública das cartas e logotipos das coleções (com fallback automático Multi-CDN).</td>
+              </tr>
+              <tr>
+                <td><strong>AwesomeAPI Câmbio</strong><br><code>https://economia.awesomeapi.com.br</code></td>
+                <td>Nenhum parâmetro de usuário (consulta pública de <code>USD-BRL</code> e <code>EUR-BRL</code>).</td>
+                <td>Conversão das cotações de referência para Reais (R$).</td>
+              </tr>
+              <tr>
+                <td><strong>LigaPokémon (Navegador Externo)</strong><br><code>https://www.ligapokemon.com.br</code></td>
+                <td>Termo de busca da carta ou coleção aberto apenas mediante toque explícito do usuário via <code>Linking.openURL</code>.</td>
+                <td>Abrir a página de pesquisa ou lista de compras diretamente no navegador padrão do dispositivo. Ao acessar o site externo, aplicam-se a política de privacidade e os termos da própria LigaPokémon.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="publicidade">
+        <h2>6. Publicidade (Google AdMob), ID de Publicidade e Consentimento (UMP / LGPD)</h2>
+        <p>
+          Para viabilizar a gratuidade do aplicativo, o <strong>BinderBR TCG</strong> integra o SDK oficial <strong>Google AdMob</strong> (<code>react-native-google-mobile-ads</code>), exibindo apenas um banner adaptativo discreto no rodapé da interface, fora da área ativa da câmera do scanner.
+        </p>
+        <h3>6.1 Dados tratados pelo SDK Google AdMob</h3>
+        <p>
+          De acordo com a sua escolha de consentimento, o SDK do Google Mobile Ads pode coletar e processar:
+        </p>
+        <ul>
+          <li><strong>Identificador de Publicidade do Android (<code>AD_ID</code>)</strong> e identificadores técnicos do dispositivo;</li>
+          <li><strong>Localização aproximada</strong> inferida a partir do endereço IP (sem acesso a GPS/localização precisa);</li>
+          <li><strong>Interações no aplicativo e com anúncios</strong> (impressões, visualizações e cliques em banners);</li>
+          <li><strong>Registros de falhas, diagnósticos e desempenho</strong> do SDK de publicidade para segurança, prevenção a fraudes e estabilidade.</li>
+        </ul>
+        <h3>6.2 Gestão de Consentimento (UMP) e Escolha do Usuário</h3>
+        <p>
+          O aplicativo inicializa a medição de anúncios aguardando o fluxo de consentimento (<code>delayAppMeasurementInit</code>) por meio da plataforma <strong>Google UMP (User Messaging Platform)</strong> e disponibiliza controles dedicados na tela <strong>Privacidade e LGPD</strong> dentro do aplicativo:
+        </p>
+        <ul>
+          <li>Você pode escolher entre <strong>anúncios personalizados</strong> ou <strong>anúncios não personalizados</strong>;</li>
+          <li>Você pode reabrir o formulário de opções de privacidade (UMP) e <strong>revogar ou alterar seu consentimento a qualquer momento</strong>;</li>
+          <li>Você também pode redefinir ou limitar o <code>AD_ID</code> diretamente nas configurações de privacidade do sistema Android.</li>
+        </ul>
+        <p>
+          Saiba mais sobre como o Google trata dados em aplicativos parceiros:
+          <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Política de Privacidade do Google</a> e
+          <a href="https://policies.google.com/technologies/partner-sites" rel="noopener noreferrer">Como o Google usa informações de sites ou apps que usam nossos serviços</a>.
+        </p>
+      </section>
+
+      <section id="publico-alvo">
+        <h2>7. Público-Alvo (13+ / Colecionadores — Art. 14 da LGPD)</h2>
+        <p>
+          O <strong>BinderBR TCG</strong> é destinado a colecionadores e usuários com <strong>13 anos ou mais</strong>. A configuração de anúncios no Google AdMob utiliza classificação máxima de conteúdo <code>T</code> (13+) e não é direcionada ao público infantil (<code>tagForChildDirectedTreatment: false</code>).
+        </p>
+        <p>
+          Caso pais ou responsáveis identifiquem qualquer uso inadequado envolvendo dados de menor de idade, solicitamos entrar em contato pelo canal
+          <mark class="editable">[PREENCHER_EMAIL_CONTATO_SANTINISS]</mark> para orientação e providências imediatas.
+        </p>
+      </section>
+
+      <section id="lgpd-direitos">
+        <h2>8. Bases Legais (Art. 7º da LGPD) e Direitos do Titular (Art. 18 da LGPD)</h2>
+        <h3>8.1 Bases Legais</h3>
+        <ul>
+          <li><strong>Execução de procedimentos preliminares / funcionalidades solicitadas pelo titular (Art. 7º, V):</strong> armazenamento local do inventário e wantlist, OCR local, buscas em APIs públicas de catálogo/câmbio e exportação/importação de backup JSON.</li>
+          <li><strong>Consentimento do titular (Art. 7º, I):</strong> coleta e uso de identificadores para personalização de publicidade via Google AdMob / UMP.</li>
+          <li><strong>Legítimo interesse e prevenção a fraudes (Art. 7º, IX):</strong> diagnósticos técnicos e proteção antifraude em anúncios não personalizados, respeitando as expectativas e direitos do titular.</li>
+        </ul>
+
+        <h3>8.2 Direitos do Titular (Art. 18 da LGPD)</h3>
+        <p>Em conformidade com o Art. 18 da Lei nº 13.709/2018, você tem direito a:</p>
+        <ol>
+          <li><strong>Confirmação da existência de tratamento e acesso aos dados:</strong> todos os dados da coleção ficam visíveis diretamente nas telas do app.</li>
+          <li><strong>Correção de dados incompletos, inexatos ou desatualizados:</strong> editáveis livremente no inventário, wantlist e ajustes.</li>
+          <li><strong>Anonimização, bloqueio ou eliminação de dados desnecessários ou excessivos:</strong> o app não coleta dados pessoais cadastrais em servidor próprio.</li>
+          <li><strong>Portabilidade dos dados:</strong> disponível nativamente pela função <strong>Exportar / Importar Backup (JSON)</strong>.</li>
+          <li><strong>Eliminação dos dados pessoais tratados com consentimento:</strong> possível via revogação do consentimento de anúncios e redefinição do <code>AD_ID</code> no Android.</li>
+          <li><strong>Informação sobre compartilhamento:</strong> compartilhamento limitado ao SDK <strong>Google AdMob</strong> para exibição e medição de anúncios conforme detalhado na Seção 6.</li>
+          <li><strong>Informação sobre a possibilidade de não fornecer consentimento:</strong> você pode recusar anúncios personalizados e continuar utilizando todas as funções do aplicativo com anúncios não personalizados.</li>
+          <li><strong>Revogação do consentimento:</strong> disponível a qualquer momento na tela <strong>Privacidade e LGPD</strong> dentro do app ou mediante contato pelo endereço <mark class="editable">[PREENCHER_EMAIL_CONTATO_SANTINISS]</mark>.</li>
+        </ol>
+      </section>
+
+      <section id="retencao">
+        <h2>9. Retenção e Exclusão de Dados</h2>
+        <ul>
+          <li><strong>Dados no aparelho:</strong> permanecem armazenados localmente enquanto o aplicativo estiver instalado no seu dispositivo.</li>
+          <li><strong>Exclusão imediata pelo usuário:</strong> você pode apagar dados localmente utilizando as opções <strong>Limpar Cache</strong> e <strong>Limpar Inventário / Wantlist</strong> em Ajustes, limpando os dados do aplicativo nas Configurações do Android ou desinstalando o aplicativo.</li>
+          <li><strong>Fotos do scanner:</strong> arquivos temporários de captura/recorte são removidos automaticamente logo após a conclusão do OCR.</li>
+          <li><strong>Backups JSON:</strong> arquivos exportados ficam exclusivamente nos locais escolhidos por você, cabendo a você sua guarda ou exclusão.</li>
+        </ul>
+      </section>
+
+      <section id="termos">
+        <h2>10. Termos de Uso e Isenção de Responsabilidade</h2>
+        <ul>
+          <li>
+            <strong>Uso permitido:</strong> o <strong>BinderBR TCG</strong> destina-se exclusivamente ao uso pessoal e não comercial para catalogação de coleções de cartas e acompanhamento de lista de desejos.
+          </li>
+          <li>
+            <strong>Cotações estimadas em R$:</strong> os preços exibidos são estimativas informativas convertidas de fontes públicas internacionais (TCGplayer e Cardmarket) utilizando taxas de câmbio públicas (AwesomeAPI), podendo divergir dos preços praticados por lojas ou marketplaces no Brasil.
+          </li>
+          <li>
+            <strong>Disponibilidade de serviços de terceiros:</strong> consultas de catálogo, imagens e cotações dependem de serviços externos (TCGdex, PokémonTCG.io, AwesomeAPI) e o redirecionamento para a LigaPokémon abre um site de terceiro independente; eventuais instabilidades ou alterações nesses serviços estão fora do controle do desenvolvedor.
+          </li>
+          <li>
+            <strong>Propriedade intelectual:</strong> <em>App não oficial, sem afiliação com Nintendo / Creatures / GAME FREAK / The Pokémon Company.</em> Nomes de personagens, cartas, ilustrações e marcas citadas pertencem exclusivamente aos seus respectivos titulares e são exibidos via APIs públicas apenas para fins de catalogação pelo colecionador.
+          </li>
+          <li>
+            <strong>Atualizações desta política:</strong> esta Política de Privacidade e Termos de Uso pode ser atualizada para refletir melhorias no aplicativo ou adequações legais, sempre indicando a nova data de vigência nesta página.
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        <strong>BinderBR TCG</strong> (<code>com.santiniss.binderbrtcg</code>) — <em>Inventário &amp; Scanner TCG em R$</em><br>
+        Desenvolvedor: <a href="https://github.com/santiniss" rel="noopener noreferrer">santiniss</a> · Contato: <mark class="editable">[PREENCHER_EMAIL_CONTATO_SANTINISS]</mark><br>
+        App não oficial, sem afiliação com Nintendo / Creatures / GAME FREAK / The Pokémon Company.
+      </p>
+    </footer>
+  </div>
+</body>
+</html>
